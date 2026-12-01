@@ -37,6 +37,7 @@ GitHub Actions (CI/CD), VS Code
 | [**Code_Architecture_Audit_Swarm**](https://github.com/AimenDro/Code_Architecture_Audit_Swarm) | GitHub App that reviews pull requests with GPT-4o — bugs, security issues, bad practices, inline on the PR | Node.js, Express, OpenAI, Octokit |
 | [**RetailMate**](https://github.com/AimenDro/RetailMate) | Offline-first POS + inventory for small shops in Pakistan (kirana, dairy, cloth) | Flutter, Dart, Drift / SQLite |
 | [**Marginly**](https://github.com/AimenDro/Marginly) | Accurate 2026 eBay fee & profit calculator for US, UK, DE, AU & CA sellers | TypeScript, React 18, Vite, Tailwind |
+| [**Text-to-SQL-Clarification-Engine**](https://github.com/AimenDro/Text-to-SQL-Clarification-Engine) | Plain-English questions to SQL — asks a clarifying question when "best customer" is ambiguous, then builds safe parameterised SQL (eval: clarification 20/20 vs 12/20) | Python, PostgreSQL, Pydantic, Gemini |
 
 ## 📊 GitHub Stats
 
