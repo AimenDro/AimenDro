@@ -38,6 +38,7 @@ GitHub Actions (CI/CD), VS Code
 | [**RetailMate**](https://github.com/AimenDro/RetailMate) | Offline-first POS + inventory for small shops in Pakistan (kirana, dairy, cloth) | Flutter, Dart, Drift / SQLite |
 | [**Marginly**](https://github.com/AimenDro/Marginly) | Accurate 2026 eBay fee & profit calculator for US, UK, DE, AU & CA sellers | TypeScript, React 18, Vite, Tailwind |
 | [**Text-to-SQL-Clarification-Engine**](https://github.com/AimenDro/Text-to-SQL-Clarification-Engine) | Plain-English questions to SQL — asks a clarifying question when "best customer" is ambiguous, then builds safe parameterised SQL (eval: clarification 20/20 vs 12/20) | Python, PostgreSQL, Pydantic, Gemini |
+| [**Offline-AI-Assistant-Model-Benchmark**](https://github.com/AimenDro/Offline-AI-Assistant-Model-Benchmark) | Offline AI assistant on your own laptop — 3 local models benchmarked on the same 30 questions (qwen2.5:3b 30/30 most accurate, llama3.2:1b fastest) | Python, Ollama, FastAPI, Pydantic |
 
 ## 📊 GitHub Stats
 
